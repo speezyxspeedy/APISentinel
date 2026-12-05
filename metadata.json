@@ -1,0 +1,6 @@
+{
+  "name": "API Sentinel",
+  "description": "Developer-focused API testing, reliability monitoring, JSON schema validation, and contract regression detection platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
